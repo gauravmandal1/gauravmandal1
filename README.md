@@ -1,14 +1,21 @@
 ![Gaurav Mandal, backend engineer in Mumbai](assets/header.svg)
 
-[Portfolio](https://gaurav-mandal.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/gaurav-mandal-81743b188) | [X](https://twitter.com/GauravMandal_) | [Email](mailto:gauravmandal667@gmail.com)
+<a href="https://www.linkedin.com/in/gaurav-mandal-81743b188"><img src="assets/linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="https://goldentriotech.vercel.app/"><img src="assets/goldentrio.svg" alt="Golden Trio Technologies" height="40"></a>
 
-## How I work
+[Portfolio](https://gaurav-mandal.vercel.app/) | [X](https://twitter.com/GauravMandal_) | [Email](mailto:gauravmandal667@gmail.com)
 
-I’m a backend engineer (SDE II) working across distributed systems, fintech and GenAI. I care about what happens when things go wrong: concurrent writes, retries, slow dependencies and partial failures.
+## I build backends for when things go wrong
 
-I like owning a system from the first design decision to production, and keeping the stack as simple as the problem allows.
+I’m a backend developer (SDE II) working across fintech, distributed systems and GenAI. The happy path is the easy part. What keeps me interested is two writes landing at once, a retry that fires twice, or a dependency that slows to a crawl.
+
+I like taking a system from a blank page to production, and keeping the stack as simple as the problem allows.
+
+Outside my day job, I run a side venture, [Golden Trio Technologies](https://goldentriotech.vercel.app/), working on IT infrastructure and security.
 
 ## Things I’ve built
+
+![250+ partners, 10,000+ invoices a day, 10,000+ concurrent sessions](assets/highlights.svg)
 
 **Channel Partner Platform** (Drip Capital)
 Led the 0-to-1 build in Ruby on Rails, serving 250+ partners. Chose database-backed Solid Cache and Solid Queue over Redis.
@@ -27,11 +34,7 @@ Handled 10,000+ concurrent sessions at 99.9% uptime.
 
 ## What I work with
 
-| Area | Tools |
-| --- | --- |
-| Languages and frameworks | Node.js (TypeScript), Ruby on Rails, Python (FastAPI) |
-| Data | PostgreSQL, Redis, MongoDB |
-| Cloud and infrastructure | AWS (Lambda, S3, Bedrock, SES), Docker |
+![Node.js, Ruby on Rails, Python, PostgreSQL, Redis, MongoDB, AWS, Docker](assets/stack.svg)
 
 ## What I hold to
 
